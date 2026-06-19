@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevCraft | بورتفوليو مواقع وصفحات هبوط</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f8f5f0;
+  --bg2:#ffffff;
+  --bg3:#f0ece4;
+  --accent:#e85d26;
+  --accent2:#2563eb;
+  --gold:#f59e0b;
+  --text:#1a1a1a;
+  --muted:#6b6b6b;
+  --border:#e2dcd4;
+  --card:#ffffff;
+  --shadow:0 4px 24px rgba(0,0,0,0.08);
+  --shadow-lg:0 12px 48px rgba(0,0,0,0.14);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(248,245,240,0.95);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 3rem;height:68px;
+}
+.logo{
+  font-family:'Cairo',sans-serif;
+  font-size:1.5rem;font-weight:900;
+  color:var(--accent);letter-spacing:-0.5px;
+  display:flex;align-items:center;gap:8px;
+}
+.logo-dot{width:10px;height:10px;background:var(--accent2);border-radius:50%;display:inline-block;margin-bottom:2px}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:0.9rem;font-weight:600;transition:color .2s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;right:0;width:0;height:2px;background:var(--accent);border-radius:2px;transition:width .25s}
+.nav-links a:hover{color:var(--accent)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  background:var(--accent);color:#fff;
+  padding:10px 24px;border-radius:8px;
+  font-family:'Cairo',sans-serif;font-size:0.88rem;font-weight:700;
+  border:none;cursor:pointer;transition:all .2s;
+  box-shadow:0 3px 12px rgba(232,93,38,0.3);
+}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(232,93,38,0.4)}
+
+/* HERO */
+.hero{
+  min-height:520px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:5rem 2rem;
+  background:linear-gradient(150deg,#fff8f4 0%,#fef3e8 40%,#eff6ff 100%);
+  position:relative;overflow:hidden;
+}
+.hero-shape{
+  position:absolute;
+  border-radius:50%;
+  opacity:0.15;
+  animation:float 6s ease-in-out infinite;
+}
+.shape1{width:400px;height:400px;background:var(--accent);top:-120px;left:-100px}
+.shape2{width:280px;height:280px;background:var(--accent2);bottom:-80px;right:-60px;animation-delay:3s}
+.shape3{width:160px;height:160px;background:var(--gold);top:60px;right:200px;animation-delay:1.5s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+
+.hero-content{position:relative;z-index:2}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#fff;border:1.5px solid var(--border);
+  color:var(--muted);font-size:0.8rem;font-weight:700;
+  padding:6px 16px;border-radius:24px;margin-bottom:1.5rem;
+  box-shadow:0 2px 8px rgba(0,0,0,0.06);
+}
+.badge-dot{width:8px;height:8px;background:#22c55e;border-radius:50%;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.6;transform:scale(1.2)}}
+.hero h1{
+  font-size:3rem;font-weight:900;color:var(--text);
+  line-height:1.15;margin-bottom:1rem;
+  font-family:'Cairo',sans-serif;
+}
+.hero h1 .highlight{
+  color:var(--accent);position:relative;
+  background:linear-gradient(90deg,var(--accent),#ff8c42);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero h1 .highlight2{
+  color:var(--accent2);
+  background:linear-gradient(90deg,var(--accent2),#60a5fa);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{color:var(--muted);font-size:1.05rem;max-width:520px;margin:0 auto 2.5rem;font-weight:500}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-primary{
+  background:linear-gradient(135deg,var(--accent),#ff6b35);
+  color:#fff;padding:14px 32px;border-radius:10px;
+  font-family:'Cairo',sans-serif;font-weight:700;font-size:0.95rem;
+  border:none;cursor:pointer;transition:all .25s;
+  box-shadow:0 4px 16px rgba(232,93,38,0.35);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(232,93,38,0.45)}
+.btn-outline{
+  background:#fff;border:2px solid var(--border);
+  color:var(--text);padding:14px 32px;border-radius:10px;
+  font-family:'Cairo',sans-serif;font-weight:700;font-size:0.95rem;
+  cursor:pointer;transition:all .25s;
+}
+.btn-outline:hover{border-color:var(--accent2);color:var(--accent2)}
+
+/* STATS */
+.stats{
+  display:flex;justify-content:center;gap:0;
+  background:#fff;border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.stat{
+  text-align:center;padding:2rem 3rem;
+  border-left:1px solid var(--border);flex:1;max-width:200px;
+}
+.stat:last-child{border-left:none}
+.stat-num{font-size:2rem;font-weight:900;color:var(--accent)}
+.stat-label{font-size:0.8rem;color:var(--muted);margin-top:4px;font-weight:600}
+
+/* SECTIONS */
+.section{padding:5rem 3rem;max-width:1100px;margin:0 auto}
+.section-header{margin-bottom:3rem}
+.section-eyebrow{
+  font-size:0.78rem;font-weight:700;color:var(--accent);
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:0.6rem;
+}
+.section-title{font-size:1.8rem;font-weight:900;color:var(--text);margin-bottom:0.5rem}
+.section-desc{color:var(--muted);font-size:0.95rem;max-width:480px}
+.section-line{width:48px;height:4px;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:2px;margin-top:1rem}
+
+/* FILTER */
+.filter-bar{display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.tab{
+  background:#fff;border:1.5px solid var(--border);color:var(--muted);
+  padding:8px 18px;border-radius:24px;font-family:'Cairo',sans-serif;
+  font-size:0.82rem;font-weight:700;cursor:pointer;transition:all .2s;
+}
+.tab.active,.tab:hover{border-color:var(--accent);color:var(--accent);background:#fff5f0}
+
+/* PROJECTS GRID */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.project-card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:16px;overflow:hidden;transition:all .3s;
+  box-shadow:var(--shadow);
+}
+.project-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--accent)}
+.card-img{
+  width:100%;height:140px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:3rem;position:relative;overflow:hidden;
+}
+.card-img::after{
+  content:'';position:absolute;inset:0;
+  background:rgba(255,255,255,0.1);
+}
+.card-body{padding:1.2rem}
+.card-tags{display:flex;gap:6px;margin-bottom:0.7rem;flex-wrap:wrap}
+.card-tag{
+  font-size:0.7rem;font-weight:700;padding:3px 10px;border-radius:12px;
+}
+.tag-land{background:#fef3e8;color:#e85d26}
+.tag-store{background:#eff6ff;color:#2563eb}
+.tag-corp{background:#f0fdf4;color:#16a34a}
+.tag-port{background:#fdf4ff;color:#9333ea}
+.card-title{font-size:1rem;font-weight:800;color:var(--text);margin-bottom:0.4rem}
+.card-desc{font-size:0.83rem;color:var(--muted);line-height:1.6;margin-bottom:1rem}
+.card-footer{display:flex;align-items:center;justify-content:space-between}
+.card-price{font-size:0.9rem;font-weight:800;color:var(--accent2)}
+.card-link{
+  font-size:0.78rem;font-weight:700;color:var(--accent);
+  text-decoration:none;border:1.5px solid var(--accent);
+  padding:5px 14px;border-radius:6px;transition:all .2s;
+}
+.card-link:hover{background:var(--accent);color:#fff}
+
+/* SERVICES */
+.services-bg{background:linear-gradient(135deg,#fff8f4 0%,#f0f7ff 100%)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.service-card{
+  background:#fff;border:1px solid var(--border);border-radius:14px;
+  padding:1.5rem;transition:all .25s;box-shadow:var(--shadow);
+}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--accent2)}
+.service-icon{font-size:2rem;margin-bottom:0.8rem}
+.service-title{font-size:0.95rem;font-weight:800;color:var(--text);margin-bottom:0.4rem}
+.service-desc{font-size:0.8rem;color:var(--muted);line-height:1.6}
+.service-price{margin-top:0.8rem;font-size:0.82rem;font-weight:700;color:var(--accent)}
+
+/* TESTIMONIALS */
+.testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.testi-card{
+  background:#fff;border:1px solid var(--border);border-radius:14px;
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.testi-stars{color:var(--gold);font-size:1rem;margin-bottom:0.8rem;letter-spacing:2px}
+.testi-text{font-size:0.87rem;color:var(--muted);line-height:1.7;margin-bottom:1rem;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:10px}
+.testi-avatar{
+  width:40px;height:40px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:0.85rem;color:#fff;
+}
+.testi-name{font-size:0.88rem;font-weight:700;color:var(--text)}
+.testi-role{font-size:0.76rem;color:var(--muted)}
+
+/* ORDER FORM */
+.form-wrap{background:#fff;border:1px solid var(--border);border-radius:20px;padding:2.5rem;box-shadow:var(--shadow-lg);max-width:720px;margin:0 auto}
+.form-header{text-align:center;margin-bottom:2rem}
+.form-header h3{font-size:1.4rem;font-weight:900;color:var(--text);margin-bottom:0.4rem}
+.form-header p{font-size:0.88rem;color:var(--muted)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.form-group{display:flex;flex-direction:column;gap:0.45rem}
+.form-group.full{grid-column:1/-1}
+label{font-size:0.82rem;font-weight:700;color:var(--text)}
+input,select,textarea{
+  background:#faf9f7;border:1.5px solid var(--border);
+  border-radius:8px;color:var(--text);
+  padding:11px 14px;font-family:'Cairo',sans-serif;
+  font-size:0.88rem;width:100%;transition:border-color .2s;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);background:#fff}
+textarea{resize:vertical;min-height:100px}
+select option{background:#fff}
+.form-submit{
+  width:100%;margin-top:1.2rem;
+  background:linear-gradient(135deg,var(--accent),#ff6b35);
+  color:#fff;border:none;padding:15px;border-radius:10px;
+  font-family:'Cairo',sans-serif;font-weight:800;font-size:1rem;
+  cursor:pointer;transition:all .25s;
+  box-shadow:0 4px 16px rgba(232,93,38,0.3);
+}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(232,93,38,0.45)}
+.success-msg{
+  display:none;text-align:center;padding:2rem;
+  color:#16a34a;font-weight:700;font-size:1.05rem;
+}
+.success-msg .checkmark{font-size:3rem;margin-bottom:0.5rem}
+
+/* FOOTER */
+footer{
+  background:var(--text);color:#e5e5e5;
+  padding:3rem 3rem 1.5rem;
+}
+.footer-inner{max-width:1100px;margin:0 auto}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+.footer-brand .footer-logo{
+  font-size:1.5rem;font-weight:900;color:#fff;margin-bottom:0.5rem;
+}
+.footer-brand p{font-size:0.85rem;color:#9ca3af;line-height:1.7;max-width:260px}
+.footer-col h4{font-size:0.9rem;font-weight:700;color:#fff;margin-bottom:1rem}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:0.6rem}
+.footer-col ul li a{color:#9ca3af;text-decoration:none;font-size:0.85rem;transition:color .2s}
+.footer-col ul li a:hover{color:var(--accent)}
+.footer-bottom{
+  display:flex;align-items:center;justify-content:space-between;
+  border-top:1px solid #374151;padding-top:1.5rem;
+  font-size:0.8rem;color:#6b7280;flex-wrap:wrap;gap:1rem;
+}
+.socials{display:flex;gap:0.8rem}
+.social-btn{
+  width:36px;height:36px;border-radius:8px;
+  border:1px solid #374151;background:transparent;
+  display:flex;align-items:center;justify-content:center;
+  color:#9ca3af;text-decoration:none;font-size:0.78rem;
+  font-weight:700;transition:all .2s;cursor:pointer;
+}
+.social-btn:hover{border-color:var(--accent);color:var(--accent);background:rgba(232,93,38,0.1)}
+
+/* SCROLL ANIMATION */
+.fade-up{opacity:0;transform:translateY(30px);transition:opacity .6s ease,transform .6s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo"><span class="logo-dot"></span>DevCraft</div>
+  <ul class="nav-links">
+    <li><a href="#projects">أعمالي</a></li>
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#testimonials">آراء العملاء</a></li>
+    <li><a href="#order">تواصل</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">احجز مشروعك 🚀</button>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-shape shape1"></div>
+  <div class="hero-shape shape2"></div>
+  <div class="hero-shape shape3"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="badge-dot"></span> متاح الآن للمشاريع الجديدة</div>
+    <h1>مواقع <span class="highlight">احترافية</span><br>تصنع <span class="highlight2">الفارق</span></h1>
+    <p>أصمم وأطور لك موقعاً أو صفحة هبوط تجذب الزوار وتحوّلهم إلى عملاء حقيقيين — تسليم سريع وجودة عالية</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">👀 شاهد أعمالي</button>
+      <button class="btn-outline" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">📩 ابدأ مشروعك</button>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat"><div class="stat-num">+40</div><div class="stat-label">مشروع منجز</div></div>
+  <div class="stat"><div class="stat-num">+30</div><div class="stat-label">عميل راضٍ</div></div>
+  <div class="stat"><div class="stat-num">3</div><div class="stat-label">سنوات خبرة</div></div>
+  <div class="stat"><div class="stat-num">24h</div><div class="stat-label">وقت الرد</div></div>
+  <div class="stat"><div class="stat-num">100%</div><div class="stat-label">رضا العملاء</div></div>
+</div>
+
+<!-- PROJECTS -->
+<div style="background:#fff">
+<div class="section" id="projects">
+  <div class="section-header fade-up">
+    <div class="section-eyebrow">🗂 Portfolio</div>
+    <div class="section-title">أعمالي المنجزة</div>
+    <div class="section-desc">كل مشروع صُمِّم بعناية لتحقيق هدف تجاري واضح</div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="filter-bar fade-up">
+    <button class="tab active" data-filter="all">الكل</button>
+    <button class="tab" data-filter="land">صفحات هبوط</button>
+    <button class="tab" data-filter="store">متاجر إلكترونية</button>
+    <button class="tab" data-filter="corp">مواقع شركات</button>
+    <button class="tab" data-filter="port">بورتفوليو</button>
+  </div>
+
+  <div class="projects-grid fade-up">
+
+    <div class="project-card" data-cat="land">
+      <div class="card-img" style="background:linear-gradient(135deg,#fff0e6,#ffd6b8)">🎯</div>
+      <div class="card-body">
+        <div class="card-tags"><span class="card-tag tag-land">صفحة هبوط</span></div>
+        <div class="card-title">Landing Page عقارات فاخرة</div>
+        <div class="card-desc">صفحة مبيعات لمشروع عقاري مع فورم جمع العملاء المحتملين وعداد تنازلي للعرض</div>
+        <div class="card-footer">
+          <span class="card-price">يبدأ من 80$</span>
+          <a class="card-link" href="#">عرض المشروع ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="store">
+      <div class="card-img" style="background:linear-gradient(135deg,#eff6ff,#bfdbfe)">🛒</div>
+      <div class="card-body">
+        <div class="card-tags"><span class="card-tag tag-store">متجر إلكتروني</span></div>
+        <div class="card-title">متجر الأناقة للملابس</div>
+        <div class="card-desc">متجر متكامل بنظام دفع إلكتروني، إدارة مخزون، وتصميم عصري على الموبايل</div>
+        <div class="card-footer">
+          <span class="card-price">يبدأ من 250$</span>
+          <a class="card-link" href="#">عرض المشروع ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="corp">
+      <div class="card-img" style="background:linear-gradient(135deg,#f0fdf4,#bbf7d0)">🏢</div>
+      <div class="card-body">
+        <div class="card-tags"><span class="card-tag tag-corp">موقع شركة</span></div>
+        <div class="card-title">موقع شركة تقنية</div>
+        <div class="card-desc">موقع متعدد الصفحات مع بلوق، صفحة خدمات، فريق العمل، وتحسين SEO</div>
+        <div class="card-footer">
+          <span class="card-price">يبدأ من 350$</span>
+          <a class="card-link" href="#">عرض المشروع ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="land">
+      <div class="card-img" style="background:linear-gradient(135deg,#fdf4ff,#e9d5ff)">📋</div>
+      <div class="card-body">
+        <div class="card-tags"><span class="card-tag tag-land">صفحة هبوط</span></div>
+        <div class="card-title">صفحة مبيعات كورس أونلاين</div>
+        <div class="card-desc">صفحة مبيعات بتصميم مقنع مع شهادات العملاء، عروض خاصة، وزر دفع مباشر</div>
+        <div class="card-footer">
+          <span class="card-price">يبدأ من 100$</span>
+          <a class="card-link" href="#">عرض المشروع ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="corp">
+      <div class="card-img" style="background:linear-gradient(135deg,#fff7ed,#fed7aa)">🍽️</div>
+      <div class="card-body">
+        <div class="card-tags"><span class="card-tag tag-corp">موقع مطعم</span></div>
+        <div class="card-title">موقع مطعم وكافيه</div>
+        <div class="card-desc">موقع أنيق مع منيو رقمي تفاعلي، نظام حجز الطاولات، وصفحة عروض يومية</div>
+        <div class="card-footer">
+          <span class="card-price">يبدأ من 200$</span>
+          <a class="card-link" href="#">عرض المشروع ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="port">
+      <div class="card-img" style="background:linear-gradient(135deg,#f0f9ff,#bae6fd)">🎨</div>
+      <div class="card-body">
+        <div class="card-tags"><span class="card-tag tag-port">بورتفوليو</span></div>
+        <div class="card-title">بورتفوليو مصمم جرافيك</div>
+        <div class="card-desc">صفحة عرض أعمال احترافية مع معرض صور تفاعلي، نبذة شخصية، وفورم تواصل</div>
+        <div class="card-footer">
+          <span class="card-price">يبدأ من 120$</span>
+          <a class="card-link" href="#">عرض المشروع ↗</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- SERVICES -->
+<div class="services-bg">
+<div class="section" id="services">
+  <div class="section-header fade-up">
+    <div class="section-eyebrow">⚙️ Services</div>
+    <div class="section-title">خدماتي</div>
+    <div class="section-desc">حلول متكاملة لتواجدك الرقمي</div>
+    <div class="section-line"></div>
+  </div>
+  <div class="services-grid fade-up">
+    <div class="service-card">
+      <div class="service-icon">🎯</div>
+      <div class="service-title">صفحة هبوط احترافية</div>
+      <div class="service-desc">صفحة مبيعات واحدة مُحسَّنة للتحويل مع تصميم جاذب ومحتوى مقنع</div>
+      <div class="service-price">يبدأ من 60$ — تسليم 3 أيام</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🛒</div>
+      <div class="service-title">متجر إلكتروني</div>
+      <div class="service-desc">متجر كامل بنظام دفع، لوحة إدارة، وتصميم احترافي متجاوب</div>
+      <div class="service-price">يبدأ من 200$ — تسليم 7 أيام</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <div class="service-title">موقع شركة / مؤسسة</div>
+      <div class="service-desc">موقع متعدد الصفحات يعبر عن هوية شركتك ويجذب العملاء</div>
+      <div class="service-price">يبدأ من 300$ — تسليم 10 أيام</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <div class="service-title">تحديث وتطوير مواقع</div>
+      <div class="service-desc">إعادة تصميم موقعك القديم أو إضافة خصائص جديدة وتحسين الأداء</div>
+      <div class="service-price">يبدأ من 80$ — حسب الطلب</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div style="background:#fff">
+<div class="section" id="testimonials">
+  <div class="section-header fade-up">
+    <div class="section-eyebrow">⭐ Reviews</div>
+    <div class="section-title">ماذا قال عملاؤنا</div>
+    <div class="section-desc">آراء حقيقية من عملاء حقيقيين</div>
+    <div class="section-line"></div>
+  </div>
+  <div class="testimonials-grid fade-up">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"تعاملت مع DevCraft لتصميم صفحة هبوط لدورتي التدريبية، النتيجة كانت خارقة! معدل التحويل ارتفع من 2% إلى 11% في أقل من شهر."</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#e85d26">أح</div>
+        <div><div class="testi-name">أحمد الرشيدي</div><div class="testi-role">مدرب تطوير ذات</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"موقع متجري كان يحتاج إعادة بناء كاملة. العمل كان سريعاً، التواصل احترافي، والنتيجة تفوق التوقعات. أنصح الجميع!"</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#2563eb">سا</div>
+        <div><div class="testi-name">سارة المنصوري</div><div class="testi-role">صاحبة متجر أزياء</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"صممنا موقع شركتنا من الصفر، الالتزام بالمواعيد ممتاز والتفاصيل الدقيقة تدل على احترافية عالية. سنعود للتعامل بالتأكيد."</div>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:#16a34a">خم</div>
+        <div><div class="testi-name">خالد مبارك</div><div class="testi-role">مدير شركة تقنية</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ORDER FORM -->
+<div style="background:linear-gradient(135deg,#fff8f4 0%,#eff6ff 100%)">
+<div class="section" id="order">
+  <div class="section-header fade-up" style="text-align:center">
+    <div class="section-eyebrow" style="text-align:center">📩 Order</div>
+    <div class="section-title">اطلب مشروعك الآن</div>
+    <div class="section-desc" style="margin:0 auto">سأرد عليك خلال 24 ساعة بعرض سعر مفصّل</div>
+    <div class="section-line" style="margin:1rem auto 0"></div>
+  </div>
+  <div class="form-wrap fade-up">
+    <div class="form-header">
+      <h3>أخبرني عن مشروعك</h3>
+      <p>كلما زادت التفاصيل، كان العرض أدق وأسرع</p>
+    </div>
+    <div id="order-form">
+      <div class="form-grid">
+        <div class="form-group">
+          <label>الاسم الكامل *</label>
+          <input type="text" id="f-name" placeholder="مثال: محمد أحمد">
+        </div>
+        <div class="form-group">
+          <label>البريد الإلكتروني أو واتساب *</label>
+          <input type="text" id="f-contact" placeholder="email@domain.com أو 0612345678">
+        </div>
+        <div class="form-group">
+          <label>نوع المشروع</label>
+          <select id="f-type">
+            <option value="">اختر نوع المشروع...</option>
+            <option>صفحة هبوط Landing Page</option>
+            <option>متجر إلكتروني</option>
+            <option>موقع شركة / مؤسسة</option>
+            <option>بورتفوليو شخصي</option>
+            <option>موقع خدمات</option>
+            <option>مدونة</option>
+            <option>تطوير موقع قائم</option>
+            <option>أخرى</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>الميزانية التقريبية</label>
+          <select id="f-budget">
+            <option value="">اختر الميزانية...</option>
+            <option>أقل من 50$</option>
+            <option>50$ - 150$</option>
+            <option>150$ - 300$</option>
+            <option>300$ - 500$</option>
+            <option>أكثر من 500$</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label>وصف المشروع</label>
+          <textarea id="f-desc" placeholder="أخبرني بالتفاصيل... ما نشاطك؟ ما الهدف من الموقع؟ هل لديك محتوى أو تصميم جاهز؟ متى تريد التسليم؟"></textarea>
+        </div>
+      </div>
+      <button class="form-submit" onclick="submitForm()">إرسال الطلب ✉️</button>
+    </div>
+    <div class="success-msg" id="success-msg">
+      <div class="checkmark">✅</div>
+      تم إرسال طلبك بنجاح!<br>
+      <span style="font-size:0.88rem;font-weight:400;color:#6b7280">سأتواصل معك في أقرب وقت ممكن — عادةً خلال 24 ساعة</span>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">⚡ DevCraft</div>
+        <p>مواقع احترافية وصفحات هبوط تبيع. نحول أفكارك إلى تجارب رقمية تترك أثراً حقيقياً.</p>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#projects">أعمالي</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#testimonials">آراء العملاء</a></li>
+          <li><a href="#order">اتصل بي</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>تواصل معي</h4>
+        <ul>
+          <li><a href="#">📧 info@devcraft.com</a></li>
+          <li><a href="#">💬 واتساب</a></li>
+          <li><a href="#">✈️ تيليجرام</a></li>
+          <li><a href="#">in لينكدإن</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 DevCraft — جميع الحقوق محفوظة</span>
+      <div class="socials">
+        <a class="social-btn" href="#" title="واتساب">W</a>
+        <a class="social-btn" href="#" title="تيليجرام">T</a>
+        <a class="social-btn" href="#" title="لينكدإن">in</a>
+        <a class="social-btn" href="#" title="بيهانس">Be</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function submitForm(){
+  const name=document.getElementById('f-name').value.trim();
+  const contact=document.getElementById('f-contact').value.trim();
+  if(!name||!contact){alert('يرجى ملء الاسم وطريقة التواصل على الأقل');return;}
+  document.getElementById('order-form').style.display='none';
+  document.getElementById('success-msg').style.display='block';
+}
+
+document.querySelectorAll('.tab').forEach(tab=>{
+  tab.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+    this.classList.add('active');
+    const filter=this.dataset.filter;
+    document.querySelectorAll('.project-card').forEach(card=>{
+      if(filter==='all'||card.dataset.cat===filter){
+        card.style.display='block';
+      } else {
+        card.style.display='none';
+      }
+    });
+  });
+});
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible')}});
+},{threshold:0.12});
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
