@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قطعتي | قطع غيار سيارات أصلية — توصيل لكل ولايات الجزائر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --asphalt:#15171b;
+  --asphalt-2:#1f2329;
+  --concrete:#f2efe9;
+  --paper:#ffffff;
+  --steel:#6b7480;
+  --steel-light:#aab2bc;
+  --signal:#ff4d1c;
+  --signal-dark:#d63d12;
+  --amber:#ffb020;
+  --ink:#15171b;
+  --line:#26292f;
+  --line-light:#e4ddd1;
+  --ok:#2f8f5b;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--concrete);color:var(--ink);line-height:1.65;font-size:16px}
+h1,h2,h3,h4,.display{font-family:'Tajawal',sans-serif}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:'Tajawal',sans-serif;font-weight:800;font-size:.78rem;
+  letter-spacing:1.5px;color:var(--signal);text-transform:uppercase;
+  margin-bottom:14px;
+}
+.eyebrow::before{content:'';width:18px;height:3px;background:var(--signal);display:inline-block;border-radius:2px}
+.sec-title{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:900;margin-bottom:10px;letter-spacing:-.5px}
+.sec-sub{color:var(--steel);font-size:1rem;max-width:560px}
+
+/* ===== hazard stripe divider — signature element ===== */
+.hazard{
+  height:14px;width:100%;
+  background:repeating-linear-gradient(135deg,var(--signal) 0 22px,var(--asphalt) 22px 44px);
+}
+
+/* ===== NAV ===== */
+header{position:sticky;top:0;z-index:100;background:rgba(21,23,27,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.wrap{display:flex;align-items:center;justify-content:space-between;height:72px;padding-top:0;padding-bottom:0}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Tajawal',sans-serif;font-weight:900;font-size:1.4rem;color:#fff}
+.brand-mark{
+  width:38px;height:38px;border-radius:9px;background:var(--signal);
+  display:flex;align-items:center;justify-content:center;font-size:1.15rem;
+  box-shadow:0 4px 14px rgba(255,77,28,.45);
+}
+.brand small{display:block;font-family:'Cairo',sans-serif;font-weight:600;font-size:.62rem;color:var(--steel-light);letter-spacing:.5px}
+.nav-links{display:flex;gap:6px;list-style:none}
+.nav-links a{
+  color:#cdd2d8;text-decoration:none;font-weight:600;font-size:.9rem;
+  padding:9px 14px;border-radius:8px;transition:.2s;
+}
+.nav-links a:hover{background:rgba(255,255,255,.06);color:#fff}
+.nav-cta{
+  background:var(--signal);color:#fff;border:none;font-family:'Cairo',sans-serif;
+  font-weight:700;font-size:.88rem;padding:11px 22px;border-radius:8px;cursor:pointer;
+  box-shadow:0 4px 14px rgba(255,77,28,.4);transition:.2s;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--signal-dark);transform:translateY(-1px)}
+.hamburger{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer;padding:4px 8px}
+
+/* ===== HERO ===== */
+.hero{background:var(--asphalt);color:#fff;position:relative;overflow:hidden;padding:64px 0 0}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative;z-index:2}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);color:#e7e9ec;font-size:.8rem;font-weight:700;
+  padding:7px 16px;border-radius:20px;margin-bottom:22px;
+}
+.hero-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.hero h1{font-size:clamp(2.1rem,4.3vw,3.4rem);font-weight:900;line-height:1.12;margin-bottom:18px}
+.hero h1 span{color:var(--signal)}
+.hero p{color:#aeb4bb;font-size:1.08rem;max-width:480px;margin-bottom:30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.btn{
+  font-family:'Cairo',sans-serif;font-weight:700;font-size:.95rem;
+  padding:15px 28px;border-radius:9px;border:none;cursor:pointer;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:.22s;
+}
+.btn-primary{background:var(--signal);color:#fff;box-shadow:0 8px 22px rgba(255,77,28,.4)}
+.btn-primary:hover{background:var(--signal-dark);transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,77,28,.5)}
+.btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.25);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.hero-trust{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);padding:24px 0 36px}
+.trust-item{font-size:.84rem;color:#9aa1a8;display:flex;align-items:center;gap:8px;font-weight:600}
+.trust-item b{color:#fff;font-family:'Tajawal',sans-serif}
+
+/* dashboard panel — signature visual */
+.dash{
+  background:var(--asphalt-2);border:1px solid var(--line);border-radius:18px;
+  padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.45);
+}
+.dash-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;color:#9aa1a8;font-size:.78rem;font-weight:700;letter-spacing:.5px}
+.dash-head .live{display:flex;align-items:center;gap:6px;color:var(--ok)}
+.dash-head .live i{width:6px;height:6px;background:var(--ok);border-radius:50%;display:inline-block;animation:pulse 1.6s infinite}
+.gauges{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.gauge{background:var(--asphalt);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
+.gauge-ring{width:74px;height:74px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-family:'Tajawal',sans-serif;font-weight:900;font-size:1.05rem;color:#fff;position:relative}
+.gauge-val{font-family:'Tajawal',sans-serif;font-weight:900;font-size:1.4rem;color:#fff}
+.gauge-lab{font-size:.72rem;color:var(--steel-light);margin-top:4px;font-weight:600}
+.dash-strip{display:flex;justify-content:space-between;background:var(--asphalt);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.dash-strip div{text-align:center}
+.dash-strip b{display:block;font-family:'Tajawal',sans-serif;color:var(--amber);font-size:1.1rem}
+.dash-strip span{font-size:.7rem;color:var(--steel-light)}
+
+/* ===== BRANDS STRIP ===== */
+.brands{background:var(--paper);border-bottom:1px solid var(--line-light);padding:26px 0}
+.brands .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}
+.brands span{font-weight:800;font-family:'Tajawal',sans-serif;color:#b9c0c8;font-size:1.05rem;letter-spacing:.5px}
+
+/* ===== CATEGORIES ===== */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.cat{
+  background:var(--paper);border:1px solid var(--line-light);border-radius:14px;
+  padding:22px 16px;text-align:center;cursor:pointer;transition:.22s;
+}
+.cat:hover{border-color:var(--signal);transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.cat-ic{font-size:1.8rem;margin-bottom:10px}
+.cat b{display:block;font-family:'Tajawal',sans-serif;font-size:.92rem}
+.cat span{font-size:.74rem;color:var(--steel)}
+
+/* ===== PRODUCTS — fiche technique / parts-ticket cards (signature) ===== */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 26px}
+.tab{
+  background:var(--paper);border:1.5px solid var(--line-light);color:var(--steel);
+  padding:8px 18px;border-radius:24px;font-family:'Cairo',sans-serif;font-size:.82rem;
+  font-weight:700;cursor:pointer;transition:.2s;
+}
+.tab.active,.tab:hover{border-color:var(--signal);color:var(--signal);background:#fff3ee}
+
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.part-card{
+  background:var(--paper);border-radius:14px;overflow:hidden;
+  border:1px solid var(--line-light);position:relative;
+  box-shadow:0 6px 20px rgba(15,17,20,.05);transition:.25s;
+}
+.part-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(15,17,20,.12)}
+.part-photo{height:170px;background:linear-gradient(135deg,#eef1f4,#dde2e8);display:flex;align-items:center;justify-content:center;font-size:3rem;position:relative}
+.part-ref{
+  position:absolute;top:10px;right:10px;background:var(--asphalt);color:var(--amber);
+  font-family:'Tajawal',sans-serif;font-size:.66rem;font-weight:800;letter-spacing:.5px;
+  padding:4px 9px;border-radius:5px;
+}
+.stock-badge{
+  position:absolute;top:10px;left:10px;background:var(--ok);color:#fff;
+  font-size:.65rem;font-weight:800;padding:4px 9px;border-radius:5px;font-family:'Tajawal',sans-serif;
+}
+.part-body{padding:16px;position:relative}
+/* perforated ticket-stub seam */
+.part-body::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:0;
+  border-top:1.5px dashed var(--line-light);
+}
+.part-body::after{
+  content:'';position:absolute;top:-7px;left:-7px;width:14px;height:14px;background:var(--concrete);border-radius:50%;
+}
+.part-fit{font-size:.74rem;color:var(--steel);margin-bottom:6px;font-weight:600}
+.part-fit b{color:var(--ink)}
+.part-title{font-family:'Tajawal',sans-serif;font-weight:800;font-size:1.02rem;margin-bottom:10px}
+.part-foot{display:flex;align-items:center;justify-content:space-between}
+.part-price{font-family:'Tajawal',sans-serif;font-weight:900;font-size:1.15rem;color:var(--ink)}
+.part-price small{font-size:.68rem;color:var(--steel);font-weight:600}
+.part-btn{
+  background:var(--asphalt);color:#fff;border:none;padding:9px 16px;border-radius:8px;
+  font-family:'Cairo',sans-serif;font-weight:700;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.part-btn:hover{background:var(--signal)}
+
+/* ===== WHY US ===== */
+.why{background:var(--asphalt);color:#fff}
+.why .sec-sub{color:var(--steel-light)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.why-card{background:var(--asphalt-2);border:1px solid var(--line);border-radius:14px;padding:24px 20px}
+.why-ic{font-size:1.7rem;margin-bottom:12px}
+.why-card h4{font-family:'Tajawal',sans-serif;font-size:1rem;margin-bottom:8px}
+.why-card p{font-size:.85rem;color:#9aa1a8}
+
+/* ===== COMPAT CHECK ===== */
+.compat{background:var(--paper);border:1px solid var(--line-light);border-radius:18px;padding:30px;display:flex;align-items:center;gap:30px;flex-wrap:wrap}
+.compat-text{flex:1;min-width:240px}
+.compat-text h3{font-family:'Tajawal',sans-serif;font-size:1.25rem;margin-bottom:8px}
+.compat-text p{color:var(--steel);font-size:.92rem}
+.compat-form{flex:1;min-width:260px;display:flex;gap:10px;flex-wrap:wrap}
+.compat-form select{flex:1;min-width:120px}
+
+/* ===== TESTIMONIALS ===== */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.testi{background:var(--paper);border:1px solid var(--line-light);border-radius:14px;padding:22px}
+.stars{color:var(--amber);letter-spacing:2px;margin-bottom:10px}
+.testi p{font-size:.88rem;color:#3a3f46;font-style:italic;margin-bottom:16px;line-height:1.7}
+.testi-author{display:flex;align-items:center;gap:10px}
+.testi-av{width:38px;height:38px;border-radius:50%;background:var(--signal);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-family:'Tajawal',sans-serif;font-size:.8rem}
+.testi-name{font-weight:700;font-size:.85rem}
+.testi-loc{font-size:.72rem;color:var(--steel)}
+
+/* ===== ORDER — work-order styled form ===== */
+.order-wrap{background:var(--asphalt);position:relative}
+.order-box{
+  background:var(--paper);border-radius:20px;max-width:760px;margin:36px auto 0;
+  box-shadow:0 30px 70px rgba(0,0,0,.4);overflow:hidden;
+}
+.order-head{background:var(--asphalt-2);color:#fff;padding:20px 28px;display:flex;justify-content:space-between;align-items:center}
+.order-head b{font-family:'Tajawal',sans-serif;font-size:1.1rem}
+.order-head span{font-size:.74rem;color:var(--steel-light);font-family:monospace}
+.order-body{padding:30px 28px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+.form-group.full{grid-column:1/-1}
+.form-group label{font-size:.82rem;font-weight:700;color:var(--ink)}
+input,select,textarea{
+  background:var(--concrete);border:1.5px solid var(--line-light);border-radius:9px;
+  padding:12px 14px;font-family:'Cairo',sans-serif;font-size:.9rem;color:var(--ink);width:100%;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--signal);background:#fff}
+textarea{min-height:90px;resize:vertical}
+.cod-note{display:flex;align-items:center;gap:10px;background:#fff3ee;border:1px solid #ffd9c9;color:var(--signal-dark);font-weight:700;font-size:.85rem;padding:12px 16px;border-radius:10px;margin:18px 0}
+.submit-btn{
+  width:100%;background:var(--signal);color:#fff;border:none;padding:16px;border-radius:10px;
+  font-family:'Tajawal',sans-serif;font-weight:800;font-size:1rem;cursor:pointer;transition:.2s;
+}
+.submit-btn:hover{background:var(--signal-dark)}
+.success-box{display:none;text-align:center;padding:50px 28px}
+.success-box .ck{font-size:3rem;margin-bottom:10px}
+.success-box h3{font-family:'Tajawal',sans-serif;font-size:1.3rem;margin-bottom:8px}
+.success-box p{color:var(--steel);font-size:.9rem}
+
+/* ===== FOOTER ===== */
+footer{background:#0e1013;color:#9aa1a8;padding:50px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.foot-brand p{font-size:.85rem;margin-top:12px;max-width:260px;line-height:1.8}
+footer h4{color:#fff;font-family:'Tajawal',sans-serif;font-size:.92rem;margin-bottom:14px}
+footer ul{list-style:none}
+footer ul li{margin-bottom:9px}
+footer ul a{color:#9aa1a8;text-decoration:none;font-size:.85rem;transition:.2s}
+footer ul a:hover{color:var(--signal)}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:.78rem;flex-wrap:wrap;gap:10px}
+
+/* ===== WHATSAPP FAB ===== */
+.wa-fab{
+  position:fixed;bottom:24px;left:24px;z-index:50;
+  background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:1.6rem;
+  text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:.2s;
+}
+.wa-fab:hover{transform:scale(1.08)}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.show{opacity:1;transform:translateY(0)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .dash{margin-top:10px}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .testi-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:700px){
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:block}
+  nav.wrap.open .nav-links{
+    display:flex;flex-direction:column;position:absolute;top:72px;right:0;left:0;
+    background:var(--asphalt-2);padding:14px 24px;gap:4px;border-bottom:1px solid var(--line);
+  }
+  nav.wrap.open .nav-cta{display:block;margin:10px 24px 16px;width:calc(100% - 48px)}
+  section{padding:56px 0}
+  .cats{grid-template-columns:1fr 1fr}
+  .products{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-trust{gap:16px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+  <nav class="wrap" id="navWrap">
+    <div class="brand"><span class="brand-mark">🔧</span><span>قطعتي<small>قطع غيار أصلية</small></span></div>
+    <ul class="nav-links">
+      <li><a href="#products">القطع</a></li>
+      <li><a href="#why">لماذا نحن</a></li>
+      <li><a href="#compat">التوافق</a></li>
+      <li><a href="#order">اطلب الآن</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">اطلب الآن 🚗</button>
+    <button class="hamburger" id="burger" onclick="toggleNav()">☰</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-badge"><span class="dot"></span> +1200 طلب تم تسليمه هذا الشهر</div>
+      <h1>قطع غيار أصلية<br>تصل <span>قبل ما تتعطل</span> رحلتك</h1>
+      <p>فلاتر، فرامل، بواجي، وقطع محرك أصلية 100% — متوفرة لأغلب السيارات الرائجة في الجزائر، مع توصيل لـ58 ولاية والدفع عند الاستلام.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">📦 تصفح القطع المتوفرة</a>
+        <a href="#compat" class="btn btn-ghost">🔍 تحقق من توافق سيارتك</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><b>+1200</b> طلب ناجح</div>
+        <div class="trust-item"><b>24-72h</b> مدة التوصيل</div>
+        <div class="trust-item"><b>58</b> ولاية مغطاة</div>
+        <div class="trust-item"><b>100%</b> دفع عند الاستلام</div>
+      </div>
+    </div>
+
+    <div class="dash reveal">
+      <div class="dash-head">
+        <span>لوحة المخزون اليوم</span>
+        <span class="live"><i></i> مباشر</span>
+      </div>
+      <div class="gauges">
+        <div class="gauge">
+          <div class="gauge-ring" style="background:conic-gradient(var(--signal) 92%,var(--line) 0)">92%</div>
+          <div class="gauge-lab">نسبة توفر القطع</div>
+        </div>
+        <div class="gauge">
+          <div class="gauge-ring" style="background:conic-gradient(var(--ok) 98%,var(--line) 0)">98%</div>
+          <div class="gauge-lab">رضا العملاء</div>
+        </div>
+      </div>
+      <div class="dash-strip">
+        <div><b>48h</b><span>متوسط التوصيل</span></div>
+        <div><b>+340</b><span>مرجع قطعة</span></div>
+        <div><b>06</b><span>أيام أسبوعياً</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hazard"></div>
+
+<!-- BRANDS -->
+<div class="brands">
+  <div class="wrap">
+    <span>Renault</span><span>Peugeot</span><span>Dacia</span><span>Hyundai</span><span>Volkswagen</span><span>Toyota</span><span>Kia</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="wrap">
+  <div class="eyebrow">الفئات</div>
+  <h2 class="sec-title">ابحث حسب نوع القطعة</h2>
+  <p class="sec-sub">تصنيف سريع يساعدك تلقى القطعة المناسبة لسيارتك خلال ثوانٍ</p>
+  <div class="cats reveal">
+    <div class="cat"><div class="cat-ic">🛢️</div><b>الزيوت والفلاتر</b><span>+60 مرجع</span></div>
+    <div class="cat"><div class="cat-ic">🛞</div><b>الفرامل والإطارات</b><span>+45 مرجع</span></div>
+    <div class="cat"><div class="cat-ic">🔋</div><b>الكهرباء والبطاريات</b><span>+38 مرجع</span></div>
+    <div class="cat"><div class="cat-ic">⚙️</div><b>قطع المحرك</b><span>+90 مرجع</span></div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="wrap" id="products">
+  <div class="eyebrow">الكتالوج</div>
+  <h2 class="sec-title">القطع الأكثر طلباً</h2>
+  <p class="sec-sub">كل قطعة موضّح عليها المرجع، التوافق، والحالة في المخزون — مثل فيشة تقنية حقيقية</p>
+
+  <div class="filter-bar reveal">
+    <button class="tab active" data-f="all">الكل</button>
+    <button class="tab" data-f="engine">المحرك</button>
+    <button class="tab" data-f="brake">الفرامل</button>
+    <button class="tab" data-f="electric">الكهرباء</button>
+  </div>
+
+  <div class="products reveal" id="grid"></div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">الضمانات</div>
+    <h2 class="sec-title">ليش تختار قطعتي؟</h2>
+    <p class="sec-sub">نفس الجدية التي تعطيها لسيارتك، نعطيها لكل طلبية</p>
+    <div class="why-grid reveal">
+      <div class="why-card"><div class="why-ic">✅</div><h4>قطع أصلية 100%</h4><p>كل قطعة موثقة بمرجعها الأصلي ومطابقة لمواصفات الصانع</p></div>
+      <div class="why-card"><div class="why-ic">🚚</div><h4>توصيل 24-72 ساعة</h4><p>لجميع الولايات الـ58 عبر شركاء توصيل موثوقين</p></div>
+      <div class="why-card"><div class="why-ic">💰</div><h4>الدفع عند الاستلام</h4><p>تتأكد من القطعة قبل الدفع، بدون أي مخاطرة</p></div>
+      <div class="why-card"><div class="why-ic">🔁</div><h4>إرجاع خلال 7 أيام</h4><p>إذا القطعة غير مطابقة لسيارتك، نستبدلها فوراً</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPAT CHECK -->
+<section class="wrap" id="compat">
+  <div class="compat reveal">
+    <div class="compat-text">
+      <h3>🔍 تحقق من توافق سيارتك بثلاث خطوات</h3>
+      <p>اختر العلامة والموديل وسنة الصنع، ونعرض لك القطع المتوافقة فوراً</p>
+    </div>
+    <div class="compat-form">
+      <select id="cBrand"><option value="">العلامة</option><option>Renault</option><option>Peugeot</option><option>Dacia</option><option>Hyundai</option><option>Volkswagen</option></select>
+      <select id="cModel"><option value="">الموديل</option><option>Clio</option><option>208</option><option>Logan</option><option>i10</option><option>Golf</option></select>
+      <select id="cYear"><option value="">السنة</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>أقدم</option></select>
+      <button class="btn btn-primary" onclick="checkCompat()" style="padding:12px 22px">تحقق</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="wrap">
+  <div class="eyebrow">آراء العملاء</div>
+  <h2 class="sec-title">عملاء وثقوا بنا</h2>
+  <div class="testi-grid reveal">
+    <div class="testi">
+      <div class="stars">★★★★★</div>
+      <p>"طلبت فلتر زيت لكليو 2019، وصل خلال يومين بالضبط، والقطعة أصلية 100%. تعامل ممتاز."</p>
+      <div class="testi-author"><div class="testi-av">ي.ب</div><div><div class="testi-name">يوسف بلحاج</div><div class="testi-loc">سطيف</div></div></div>
+    </div>
+    <div class="testi">
+      <div class="stars">★★★★★</div>
+      <p>"كنت خايف من الشراء أونلاين، لكن خيار الدفع عند الاستلام طمأنني. القطعة وصلت مطابقة تماماً."</p>
+      <div class="testi-author"><div class="testi-av">س.ر</div><div><div class="testi-name">سامية رحماني</div><div class="testi-loc">وهران</div></div></div>
+    </div>
+    <div class="testi">
+      <div class="stars">★★★★★</div>
+      <p>"تواصلت عبر واتساب وردوا علي بسرعة، وساعدوني نلقى القطعة المضبوطة لسيارتي. أنصح بيهم بزاف."</p>
+      <div class="testi-author"><div class="testi-av">ك.م</div><div><div class="testi-name">كريم مزياني</div><div class="testi-loc">الجزائر العاصمة</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<div class="order-wrap" id="order">
+  <div class="wrap" style="padding:80px 24px">
+    <div style="text-align:center;color:#fff">
+      <div class="eyebrow" style="color:var(--amber);justify-content:center">طلب القطعة</div>
+      <h2 class="sec-title" style="color:#fff">أكمل بيانات الطلب</h2>
+      <p class="sec-sub" style="color:#9aa1a8;margin:0 auto">سنتواصل معك عبر واتساب لتأكيد الطلب خلال دقائق</p>
+    </div>
+
+    <div class="order-box reveal">
+      <div class="order-head">
+        <b>🧾 وصل طلب قطعة غيار</b>
+        <span id="orderNum">#PR-0000</span>
+      </div>
+      <div class="order-body">
+        <div id="orderForm">
+          <div class="form-grid">
+            <div class="form-group"><label>الاسم الكامل *</label><input id="o-name" placeholder="مثال: عبد الرحمن قاسمي"></div>
+            <div class="form-group"><label>رقم الهاتف *</label><input id="o-phone" placeholder="05XXXXXXXX / 06XXXXXXXX / 07XXXXXXXX"></div>
+            <div class="form-group"><label>القطعة المطلوبة *</label><input id="o-product" placeholder="مثال: فلتر زيت Clio"></div>
+            <div class="form-group"><label>الولاية *</label>
+              <select id="o-wilaya"><option value="">اختر الولاية</option></select>
+            </div>
+            <div class="form-group full"><label>العنوان الكامل *</label><input id="o-address" placeholder="الحي، الشارع، رقم المنزل"></div>
+            <div class="form-group full"><label>ملاحظات إضافية</label><textarea id="o-notes" placeholder="موديل السيارة، سنة الصنع، أو أي تفاصيل تساعدنا..."></textarea></div>
+          </div>
+          <div class="cod-note">💰 الدفع عند الاستلام — لا حاجة لدفع أي مبلغ الآن</div>
+          <button class="submit-btn" onclick="submitOrder()">إرسال الطلب عبر واتساب ✅</button>
+        </div>
+
+        <div class="success-box" id="successBox">
+          <div class="ck">✅</div>
+          <h3>تم استلام طلبك بنجاح!</h3>
+          <p>سيتواصل معك فريقنا عبر واتساب خلال دقائق لتأكيد الطلبية وموعد التوصيل.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand"><span class="brand-mark">🔧</span><span style="color:#fff">قطعتي</span></div>
+        <p>وجهتك الموثوقة لقطع غيار السيارات الأصلية في الجزائر — جودة مضمونة وتوصيل سريع لكل الولايات.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul><li><a href="#products">القطع</a></li><li><a href="#why">لماذا نحن</a></li><li><a href="#compat">التوافق</a></li><li><a href="#order">اطلب الآن</a></li></ul>
+      </div>
+      <div>
+        <h4>الفئات</h4>
+        <ul><li><a href="#products">الزيوت والفلاتر</a></li><li><a href="#products">الفرامل</a></li><li><a href="#products">الكهرباء</a></li><li><a href="#products">قطع المحرك</a></li></ul>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <ul><li><a href="https://wa.me/213557626213" target="_blank">💬 واتساب: 0557 62 62 13</a></li><li><a href="#">📧 info@9it3ti.dz</a></li><li><a href="#">📍 الجزائر العاصمة</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 قطعتي — جميع الحقوق محفوظة</span>
+      <span>نموذج عرض تجريبي — DevCraft</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-fab" id="waFab" href="#" target="_blank">💬</a>
+
+<script>
+/* ====== WhatsApp base ====== */
+const WA = "213557626213";
+document.getElementById('waFab').href = `https://wa.me/${WA}?text=${encodeURIComponent('مرحباً، أريد الاستفسار عن قطع الغيار المتوفرة')}`;
+
+/* ====== Mobile nav ====== */
+function toggleNav(){ document.getElementById('navWrap').classList.toggle('open'); }
+document.addEventListener('click', e=>{
+  const nav = document.getElementById('navWrap');
+  if(nav.classList.contains('open') && !nav.contains(e.target)) nav.classList.remove('open');
+});
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navWrap').classList.remove('open')));
+
+/* ====== 58 wilayas (clean, no duplicates) ====== */
+const wilayas = [
+"01 أدرار","02 الشلف","03 الأغواط","04 أم البواقي","05 باتنة","06 بجاية",
+"07 بسكرة","08 بشار","09 البليدة","10 البويرة","11 تمنراست","12 تبسة",
+"13 تلمسان","14 تيارت","15 تيزي وزو","16 الجزائر","17 الجلفة","18 جيجل",
+"19 سطيف","20 سعيدة","21 سكيكدة","22 سيدي بلعباس","23 عنابة","24 قالمة",
+"25 قسنطينة","26 المدية","27 مستغانم","28 المسيلة","29 معسكر","30 ورقلة",
+"31 وهران","32 البيض","33 إليزي","34 برج بوعريريج","35 بومرداس","36 الطارف",
+"37 تندوف","38 تيسمسيلت","39 الوادي","40 خنشلة","41 سوق أهراس","42 تيبازة",
+"43 ميلة","44 عين الدفلى","45 النعامة","46 عين تموشنت","47 غرداية","48 غليزان",
+"49 تيميمون","50 برج باجي مختار","51 أولاد جلال","52 بني عباس","53 عين صالح",
+"54 عين قزام","55 تقرت","56 جانت","57 المغير","58 المنيعة"
+];
+const wSelect = document.getElementById('o-wilaya');
+wilayas.forEach(w=>{ const o=document.createElement('option'); o.textContent=w; wSelect.appendChild(o); });
+
+/* ====== Products catalog ====== */
+const products = [
+  {ref:"OIL-2500", cat:"engine", icon:"🛢️", title:"فلتر زيت — Renault Clio", fit:"يلائم: Clio III / IV", price:"2,500", stock:"متوفر"},
+  {ref:"BRK-4500", cat:"brake", icon:"🛞", title:"فحمات فرامل أمامية — Peugeot 208", fit:"يلائم: 208 / 2008", price:"4,500", stock:"متوفر"},
+  {ref:"BAT-9500", cat:"electric", icon:"🔋", title:"بطارية 60Ah — Dacia Logan", fit:"يلائم: Logan / Sandero", price:"9,500", stock:"كمية محدودة"},
+  {ref:"SPK-2200", cat:"electric", icon:"⚡", title:"بوجيهات NGK (طقم 4)", fit:"يلائم: أغلب السيارات البنزين", price:"2,200", stock:"متوفر"},
+  {ref:"BLT-3100", cat:"engine", icon:"⚙️", title:"سير المروحة — Hyundai i10", fit:"يلائم: i10 / i20", price:"3,100", stock:"متوفر"},
+  {ref:"SRV-12000", cat:"engine", icon:"🔧", title:"كيت سيرفو دركسيون", fit:"يلائم: Volkswagen Golf", price:"12,000", stock:"عند الطلب"},
+];
+
+const grid = document.getElementById('grid');
+function renderProducts(filter){
+  grid.innerHTML = "";
+  products.filter(p=> filter==='all' || p.cat===filter).forEach(p=>{
+    const el = document.createElement('div');
+    el.className = 'part-card';
+    el.innerHTML = `
+      <div class="part-photo">
+        <span class="part-ref">REF: ${p.ref}</span>
+        <span class="stock-badge">${p.stock}</span>
+        ${p.icon}
+      </div>
+      <div class="part-body">
+        <div class="part-fit">${p.fit}</div>
+        <div class="part-title">${p.title}</div>
+        <div class="part-foot">
+          <div class="part-price">${p.price} <small>دج</small></div>
+          <button class="part-btn" onclick="quickOrder('${p.title.replace(/'/g,"")}')">اطلب الآن</button>
+        </div>
+      </div>`;
+    grid.appendChild(el);
+  });
+}
+renderProducts('all');
+
+document.querySelectorAll('.tab').forEach(tab=>{
+  tab.addEventListener('click', function(){
+    document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+    this.classList.add('active');
+    renderProducts(this.dataset.f);
+  });
+});
+
+function quickOrder(name){
+  document.getElementById('o-product').value = name;
+  document.getElementById('order').scrollIntoView({behavior:'smooth'});
+}
+
+/* ====== Compatibility check (demo logic) ====== */
+function checkCompat(){
+  const b = document.getElementById('cBrand').value;
+  const m = document.getElementById('cModel').value;
+  if(!b || !m){ alert('من فضلك اختر العلامة والموديل'); return; }
+  document.getElementById('products').scrollIntoView({behavior:'smooth'});
+}
+
+/* ====== Order form -> WhatsApp ====== */
+let orderCounter = 1042;
+document.getElementById('orderNum').textContent = '#PR-' + orderCounter;
+
+function submitOrder(){
+  const name = document.getElementById('o-name').value.trim();
+  const phone = document.getElementById('o-phone').value.trim();
+  const product = document.getElementById('o-product').value.trim();
+  const wilaya = document.getElementById('o-wilaya').value;
+  const address = document.getElementById('o-address').value.trim();
+  const notes = document.getElementById('o-notes').value.trim();
+
+  if(!name || !phone || !product || !wilaya || !address){
+    alert('⚠️ من فضلك املأ جميع الحقول المطلوبة (*)');
+    return;
+  }
+  const phoneOk = /^0[5-7][0-9]{8}$/.test(phone.replace(/\s/g,''));
+  if(!phoneOk){
+    alert('⚠️ تأكد من رقم الهاتف (يبدأ بـ 05 أو 06 أو 07 ويتكون من 10 أرقام)');
+    return;
+  }
+
+  const msg =
+`🧾 طلب جديد رقم #PR-${orderCounter}
+الاسم: ${name}
+الهاتف: ${phone}
+القطعة: ${product}
+الولاية: ${wilaya}
+العنوان: ${address}
+ملاحظات: ${notes || '—'}
+الدفع: عند الاستلام`;
+
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, '_blank');
+
+  document.getElementById('orderForm').style.display = 'none';
+  document.getElementById('successBox').style.display = 'block';
+}
+
+/* ====== Scroll reveal ====== */
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); } });
+}, {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
